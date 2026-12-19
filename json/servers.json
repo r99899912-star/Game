@@ -1,15 +1,14 @@
-
 [
   {
-    "logo": "Moscow",
-    "id": "1",
-    "status": "",
-    "online": "100",
+    "id": 1,
+    "online": "200",
     "maxonline": "100",
     "color": "FF0000",
     "x2": "false",
     "key": "1424",
     "name": "You RUSSIA",
+    "firstname": "Москва",
+    "logo": "moscow",
     "secondname": "",
     "url": "red.blackrussia.online",
     "ip": "188.127.241.74",
